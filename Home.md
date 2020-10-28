@@ -22,7 +22,7 @@ It's been a while since I did any proper tech projects. As a learning exercise I
 [Python](https://www.python.org/) - code.
 
 ## Thanks to
-Gus who [describes](https://pimylifeup.com/raspberry-pi-distance-sensor/) how to set the hardware up.
+Gus at PiMyLifeUp who [describes](https://pimylifeup.com/raspberry-pi-distance-sensor/) how to set the hardware up.
 
 ## What's in a name?
 LolaT is a backronym from my favourite car, the beautiful Lola T70.
