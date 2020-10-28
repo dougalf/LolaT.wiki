@@ -16,10 +16,10 @@ It's been a while since I did any proper tech projects. As a learning exercise I
 * Bits of wood to mount the module over the bucket.
 
 ## Software / services
-[InfluxDB](https://www.influxdata.com/) - time series database.
-[Grafana](https://grafana.com/) - data display.
-[Github](https://github.com/users/dougalf/projects/1) - source code control and documentation.
-[Python](https://www.python.org/) - code.
+* [InfluxDB](https://www.influxdata.com/) - time series database.
+* [Grafana](https://grafana.com/) - data display.
+* [Github](https://github.com/users/dougalf/projects/1) - source code control and documentation.
+* [Python](https://www.python.org/) - code.
 
 ## Thanks to
 Gus at PiMyLifeUp who [describes](https://pimylifeup.com/raspberry-pi-distance-sensor/) how to set the hardware up.
