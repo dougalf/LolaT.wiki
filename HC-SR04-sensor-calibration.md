@@ -6,9 +6,12 @@ Not really necessary as I'll use a look-up table to map sensor output to fluid v
 
 This hardware is not very accurate. At short distances it's over: 30mm actual, reading 33, around the meter it gets close: 90 v 91 and at longer ranges it's short: 300 v 287. Strangely enough these 'long' offsets are fairly consistent: 800 v 786. To confound the 'short range, long result' theory I also have 50 v 47.
 
-The results are consistent enough, with the occasional outlier.
+The results are consistent enough, with the occasional outlier. Reasonable strategy is: take 5 readings, discard the highest and lowest, average the rest.
 
 Closest range is 30mm.
+
+Sensing cone is surprisingly narrow, only registering things that are within roughly 10° of the centre line. This is based on a limited test case.
+ 
 
 ## Methodology and results
 
@@ -51,3 +54,24 @@ Tape measure| Readings| Average
 
 ### Observations
 * Making the distance 10mm gave readings of 12100, 12097, 12100 (12m). There is probably an error in the calibration code.
+
+## Sensor cone
+
+Datasheet says "measuring angle 15°".
+
+Set it 500mm away from the surface, slide in a piece of wood from the left side at 245mm distance from the sensor. Do a binary chop to find the point at which the wood fails to register. Only report the average reading. Note any outlier events.
+
+Wood edge distance from centre line | Reading
+------------------------------------|------
+0|275
+300|489
+160|489
+80|488
+40|275
+60|488
+50|488
+45|315, 307, 299
+
+Moving the wood obstacle to 11cm from the sensor. Wood directly on the centre line: 111. Wood edge on centre line, wood to right: 115, wood on left: 120, 124, 124. 15mm from centre line, 489.
+
+10° conclusion above is based on the 245mm away test. Further research could be done at different distances and placing the wood in different points to check it is a cone: above, 45°, right hand side etc.
