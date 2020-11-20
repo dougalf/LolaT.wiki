@@ -1,0 +1,1 @@
+![LolaT architecture diagram](https://github.com/dougalf/LolaT/blob/main/docs/architecture.png)
