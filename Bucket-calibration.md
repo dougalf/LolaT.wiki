@@ -1,6 +1,6 @@
 # Calibrating LolaT for your bucket and sensor
 
-![bucket calibration set-up](https://github.com/dougalf/LolaT/blob/main/images/tests/bucket%20calibration%20set-up.jpg)
+![bucket calibration set-up](https://github.com/dougalf/LolaT/blob/main/docs/tests/bucket%20calibration%20set-up.jpg)
 
 _My physical set-up_
 
@@ -10,7 +10,7 @@ _My physical set-up_
 
 Run [lolat/calibrate_bucket.py](https://github.com/dougalf/LolaT/blob/main/lolat/calibrate_bucket.py) from the command line and follow the instructions, adding measured amounts of fluid to your container, ten of them should give enough data points. It creates the file bucket_calibration.json which will serve as input to lolat itself.
 
-![result of 3 calibration runs](https://github.com/dougalf/LolaT/blob/main/images/tests/calibrate%20bucket%20results.png)
+![result of 3 calibration runs](https://github.com/dougalf/LolaT/blob/main/docs/tests/calibrate%20bucket%20results.png)
 
 _Graphed output from 3 calibration runs_
 
