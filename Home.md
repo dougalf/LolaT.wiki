@@ -22,5 +22,5 @@ Gus at PiMyLifeUp who [describes](https://pimylifeup.com/raspberry-pi-distance-s
 ## What's in a name?
 LolaT is a backronym from my favourite car, the beautiful Lola T70.
 
-![](https://github.com/dougalf/LolaT/blob/main/images/Lola%20T70%20Zandvoort%20edit.jpg)
+![](https://github.com/dougalf/LolaT/blob/main/docs/Lola%20T70%20Zandvoort%20edit.jpg)
 
