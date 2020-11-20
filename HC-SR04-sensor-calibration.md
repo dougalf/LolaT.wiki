@@ -22,7 +22,7 @@ Trying to get readings closer than 10mm gives a result above ~12000. Perhaps som
 
 ## Methodology and raw results
 
-![basic test set-up](https://github.com/dougalf/LolaT/blob/main/images/tests/basic%20test%20set-up.jpg)
+![basic test set-up](https://github.com/dougalf/LolaT/blob/main/docs/tests/basic%20test%20set-up.jpg)
 
 _Basic test set-up. Sensor is mounted on a bit wood. Move the wood, bounce the signal off the glass wall, run the code to get a reading_
 
@@ -45,13 +45,13 @@ Tape measure| Readings| Average
 * Taking the sensor out of the mount and pointing it straight up at the bottom of a cupboard gave readings of 298, 298, 298 and 298, 298, 297.
 * Putting the sensor close and parallel to the wall gives 342, 345, 346 and 346, 346, 347.
 
-![2 surface test set-up](https://github.com/dougalf/LolaT/blob/main/images/tests/2%20surface%20test%20set-up.jpg)
+![2 surface test set-up](https://github.com/dougalf/LolaT/blob/main/docs/tests/2%20surface%20test%20set-up.jpg)
 
 _2 surface test set-up. Any strange results from having a wall_ and _the floor within the cone?_
 
 ## Close range tests
 
-![Close range test set-up](https://github.com/dougalf/LolaT/blob/main/images/tests/close%20range%20test%20set-up.jpg)
+![Close range test set-up](https://github.com/dougalf/LolaT/blob/main/docs/tests/close%20range%20test%20set-up.jpg)
 
 _Close range test set-up. Instead of the glass wall use a new piece of wood. Move that, bounce the signal off it, run the code to get a reading_
 
@@ -77,7 +77,7 @@ Tape measure| Readings| Average
 
 ## Sensor cone
 
-![sensor cone test set-up](https://github.com/dougalf/LolaT/blob/main/images/tests/sensor%20conde%20test%20set-up.jpg)
+![sensor cone test set-up](https://github.com/dougalf/LolaT/blob/main/docs/tests/sensor%20conde%20test%20set-up.jpg)
 
 _Sensor cone test set-up. Introduce the vertical piece of wood at a fixed distance from the sensor. Move it relative to the centre line, run the code to get a reading, see if the result is 'distance to glass' or 'distance to wood'._
 
